@@ -1,6 +1,6 @@
 def table(num):
     for i in range(1, 11):
-        print(num * 1)
+        print(num * i, end=" ")
     print()
 
 def main():
